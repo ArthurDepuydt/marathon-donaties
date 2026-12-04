@@ -1,0 +1,14 @@
+{
+  "name": "marathon-donaties",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "1.49.1"
+  }
+}
