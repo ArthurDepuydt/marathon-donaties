@@ -4,7 +4,8 @@ name: Donaties bijwerken
 
 on:
   schedule:
-    - cron: "*/5 * * * *" # GitHub start geplande runs vaak enkele minuten later
+    # Niet op :00/:05/... (piekmomenten bij GitHub, runs worden dan vaak geschrapt)
+    - cron: "3-59/5 * * * *"
   workflow_dispatch: # handmatig starten via tabblad Actions
 
 permissions:
